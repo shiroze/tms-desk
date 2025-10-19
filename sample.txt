@@ -1,0 +1,12 @@
+Modern UI:
+https://rjcodeadvance.com/iu-moderno-submenu-desplegable-deslizante-menu-lateral-responsivo-only-form-c-winform/
+https://rjcodeadvance.com/final-modern-ui-aero-snap-window-resizing-sliding-menu-c-winforms/
+
+Source Code
+https://github.com/RJCodeAdvance/CRUD-MVP-C-SHARP-SQL-WINFORMS-PART-3-FINAL
+
+Skin UI
+https://github.com/IgnaceMaes/MaterialSkin
+https://github.com/Taiizor/ReaLTaiizor
+https://github.com/yhuse/SunnyUI
+https://github.com/ComponentFactory/Krypton

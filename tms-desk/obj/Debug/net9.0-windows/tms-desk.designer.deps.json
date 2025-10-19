@@ -1,0 +1,61 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "ReaLTaiizor/3.8.1.3": {
+        "runtime": {
+          "lib/net9.0-windows7.0/ReaLTaiizor.dll": {
+            "assemblyVersion": "3.8.1.3",
+            "fileVersion": "3.8.1.3"
+          }
+        }
+      },
+      "SunnyUI/3.8.9": {
+        "dependencies": {
+          "SunnyUI.Common": "3.8.9"
+        },
+        "runtime": {
+          "lib/net9.0-windows7.0/SunnyUI.dll": {
+            "assemblyVersion": "3.8.9.0",
+            "fileVersion": "3.8.9.0"
+          }
+        }
+      },
+      "SunnyUI.Common/3.8.9": {
+        "runtime": {
+          "lib/net9.0/SunnyUI.Common.dll": {
+            "assemblyVersion": "3.8.9.0",
+            "fileVersion": "3.8.9.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ReaLTaiizor/3.8.1.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZIIXX5Elr/+Z+LDHviUQGQa3O3Ah2oDIIaYKwm5gpAHcxGWsjIsidsXQBWU1c8mrZHx3JmHr8SS4hmf9Ohpm6w==",
+      "path": "realtaiizor/3.8.1.3",
+      "hashPath": "realtaiizor.3.8.1.3.nupkg.sha512"
+    },
+    "SunnyUI/3.8.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/7ynu4FPreGO6BpP1hDnsudxQldK1jo44k+kxTsI+ftVuPkYDxOj6/leb0HFif9Vn/dYU6dCf6+YPtB7dZorWg==",
+      "path": "sunnyui/3.8.9",
+      "hashPath": "sunnyui.3.8.9.nupkg.sha512"
+    },
+    "SunnyUI.Common/3.8.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8Tl9wVGiC/ct66NTvjnvlpo7n+8oBFdepcWZ/j+l95BgwXCXqNSB/Z+UKelHAyenq67R0N7u7vusTCdwBO+MzQ==",
+      "path": "sunnyui.common/3.8.9",
+      "hashPath": "sunnyui.common.3.8.9.nupkg.sha512"
+    }
+  }
+}
